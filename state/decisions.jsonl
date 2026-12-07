@@ -54,3 +54,4 @@
 {"time": "2026-12-04T01:04:34.086083", "bar": "2026-12-03", "price": 52853.16, "signal": 0.0, "risk": "ok", "action": "hold", "equity": 9141.042443412853, "halted": false, "halt_reason": ""}
 {"time": "2026-12-05T07:44:37.065030", "bar": "2026-12-04", "price": 45500.0, "signal": 0.0, "risk": "ok", "action": "hold", "equity": 9141.042443412853, "halted": false, "halt_reason": ""}
 {"time": "2026-12-06T07:31:11.169479", "bar": "2026-12-05", "price": 43078.71, "signal": 0.0, "risk": "ok", "action": "hold", "equity": 9141.042443412853, "halted": false, "halt_reason": ""}
+{"time": "2026-12-07T08:09:18.726763", "bar": "2026-12-06", "price": 46428.74, "signal": 0.0, "risk": "ok", "action": "hold", "equity": 9141.042443412853, "halted": false, "halt_reason": ""}
